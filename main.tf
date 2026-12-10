@@ -6,3 +6,11 @@ resource "aws_instance" "vm" {
     Name = "tf-serevr"
   }
 }
+
+
+resource "aws_vpc" "vnet" {
+  cidr_block = "192.168.0.0/16"
+  tags = {
+    Name = "tf-vpc"
+  } 
+}
